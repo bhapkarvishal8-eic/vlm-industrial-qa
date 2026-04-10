@@ -1,0 +1,7 @@
+ollama
+rich
+opencv-python
+Pillow
+pydantic
+loguru
+python-dotenv
