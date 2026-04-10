@@ -1,0 +1,32 @@
+# ── Large data files ──────────────────────────────
+data/mvtec_raw/
+data/yolo_mvtec/
+data/calibration_data/
+
+# ── Model weights and engines ─────────────────────
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+models/runs/
+models/tensorrt/
+
+# ── Outputs ───────────────────────────────────────
+outputs/
+logs/
+
+# ── Python ────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyc
+.env
+*.egg-info/
+
+# ── System ────────────────────────────────────────
+.DS_Store
+
+# ── Ultralytics training runs ──────────────────────
+runs/
+mlruns/
+mlflow/
